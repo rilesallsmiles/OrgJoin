@@ -244,6 +244,164 @@ footer{background:var(--ink);border-top:1px solid #1D4548;color:#8FA9A8;font-siz
 #working-together .section-intro { color: #566868 !important; }
 #working-together > .w > .eyebrow { color: #8A511F; }
 
+/* Operating Friction Map — visual sample */
+.oj-map {
+  margin-top: 48px;
+  padding: 38px;
+  background: #F4EFE7;
+  border: 1px solid #DDD5C8;
+  color: #1B2B2C;
+}
+.oj-map * {
+  box-sizing: border-box;
+}
+.oj-map .map-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #8A511F;
+  margin: 0 0 12px;
+}
+.oj-map h3,
+.oj-map h4 {
+  color: #0B2A2C;
+}
+.oj-map h3 {
+  font-size: clamp(25px, 3vw, 36px);
+  margin: 0 0 12px;
+}
+.oj-map .map-intro {
+  color: #566868;
+  max-width: 750px;
+  margin: 0 0 32px;
+}
+.oj-map .map-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+.oj-map .map-panel {
+  background: #fff;
+  border: 1px solid #DDD5C8;
+  padding: 28px;
+}
+.oj-map h4 {
+  font-size: 19px;
+  margin: 0 0 22px;
+}
+.oj-map .friction-item {
+  margin-bottom: 20px;
+}
+.oj-map .friction-item:last-child {
+  margin-bottom: 0;
+}
+.oj-map .friction-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+.oj-map .friction-head strong {
+  color: #0B2A2C;
+  font-weight: 600;
+}
+.oj-map .friction-head span {
+  color: #566868;
+  white-space: nowrap;
+}
+.oj-map .friction-track {
+  height: 10px;
+  background: #E7E1D8;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.oj-map .friction-fill {
+  display: block;
+  height: 100%;
+  border-radius: 20px;
+}
+.oj-map .high { background: #A5622A; }
+.oj-map .moderate { background: #B6A186; }
+.oj-map .low { background: #7A9691; }
+.oj-map .map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 12px;
+  color: #566868;
+  margin-top: 24px;
+}
+.oj-map .map-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.oj-map .map-legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.oj-map .finding {
+  border-left: 3px solid #A5622A;
+  padding-left: 18px;
+  margin-bottom: 28px;
+}
+.oj-map .finding strong {
+  display: block;
+  color: #0B2A2C;
+  margin-bottom: 8px;
+}
+.oj-map .finding p,
+.oj-map .action p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #566868;
+}
+.oj-map .action {
+  padding: 15px 0;
+  border-top: 1px solid #DDD5C8;
+}
+.oj-map .action strong {
+  color: #0B2A2C;
+  display: block;
+  margin-bottom: 5px;
+}
+.oj-map .measure-title {
+  margin: 22px 0 8px;
+  font-weight: 700;
+  font-size: 13px;
+  color: #8A511F;
+}
+.oj-map .measures {
+  font-size: 13px;
+  color: #1B2B2C;
+  line-height: 1.7;
+  margin: 0;
+}
+.oj-map .map-note {
+  color: #566868;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 25px 0 0;
+  border-top: 1px solid #DDD5C8;
+  padding-top: 18px;
+}
+@media (max-width: 850px) {
+  .oj-map { padding: 24px; }
+  .oj-map .map-layout {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .oj-map { padding: 18px; }
+  .oj-map .map-panel { padding: 20px; }
+}
+
 </style><link href="https://orgjoints.com/" rel="canonical">
 <meta content="website" property="og:type"/><meta content="https://orgjoints.com/" property="og:url"/><meta content="Organizational Joinery | Strong teams. Broken joints." property="og:title"/><meta content="I help CEOs of scaling companies find where execution breaks and install just enough structure to fix it. Free 30-minute call." property="og:description"/><meta content="summary_large_image" name="twitter:card"/><meta content="#123C3F" name="theme-color"/><meta content="https://orgjoints.com/orgjoints-assets/social-preview.png" property="og:image"/></link></link></link></link></head>
 <body>
@@ -295,18 +453,178 @@ footer{background:var(--ink);border-top:1px solid #1D4548;color:#8FA9A8;font-siz
 </div>
 <p class="deliverable-note"><strong>A clean boundary:</strong> The diagnostic is a standalone deliverable, not a commitment to a larger engagement. Installation is separately scoped and approved. The exact timeline, interview count, and fixed fee are agreed before paid work begins.</p>
 
-<div class="sample-map" id="sample-map">
-<p class="sample-label">Inside the deliverable · Illustrative example</p>
-<h3>A finding your leadership team can act on.</h3>
-<p class="sample-lead">A practical excerpt showing how an operating concern becomes a testable decision—not an unsupported diagnosis.</p>
-<div class="sample-facts">
-<div><span>Observed friction · Example</span><strong>Routine customer commitments repeatedly return to the founder for approval.</strong></div>
-<div><span>Possible mechanism · To verify</span><strong>Decision thresholds may be unclear; customer risk or capacity constraints may also explain escalations.</strong></div>
-<div><span>Recommended next decision · Experiment</span><strong>Test delegated approvals within defined commercial and delivery limits.</strong></div>
-<div><span>Measures of success</span><strong>Decision cycle time, escalation frequency, and exception rate.</strong></div>
+
+<div class="oj-map" id="sample-map">
+
+  <p class="map-label">
+    Inside the deliverable · Illustrative example
+  </p>
+
+  <h3>Operating Friction Map</h3>
+
+  <p class="map-intro">
+    A visual assessment of where execution is slowing
+    down, what the evidence suggests, and which
+    interventions leadership should consider.
+  </p>
+
+  <div class="map-layout">
+
+    <!-- LEFT: VISUAL ASSESSMENT -->
+    <div class="map-panel">
+
+      <h4>Where friction is concentrated</h4>
+
+      <div class="friction-item">
+        <div class="friction-head">
+          <strong>Decision clarity</strong>
+          <span>High</span>
+        </div>
+        <div class="friction-track"
+             role="img"
+             aria-label="Decision clarity: high friction">
+          <span class="friction-fill high"
+                style="width:85%"></span>
+        </div>
+      </div>
+
+      <div class="friction-item">
+        <div class="friction-head">
+          <strong>Role ownership</strong>
+          <span>Moderate</span>
+        </div>
+        <div class="friction-track"
+             role="img"
+             aria-label="Role ownership: moderate friction">
+          <span class="friction-fill moderate"
+                style="width:56%"></span>
+        </div>
+      </div>
+
+      <div class="friction-item">
+        <div class="friction-head">
+          <strong>Cross-functional handoffs</strong>
+          <span>High</span>
+        </div>
+        <div class="friction-track"
+             role="img"
+             aria-label="Cross-functional handoffs: high friction">
+          <span class="friction-fill high"
+                style="width:78%"></span>
+        </div>
+      </div>
+
+      <div class="friction-item">
+        <div class="friction-head">
+          <strong>Management cadence</strong>
+          <span>Moderate</span>
+        </div>
+        <div class="friction-track"
+             role="img"
+             aria-label="Management cadence: moderate friction">
+          <span class="friction-fill moderate"
+                style="width:48%"></span>
+        </div>
+      </div>
+
+      <div class="friction-item">
+        <div class="friction-head">
+          <strong>Information visibility</strong>
+          <span>Low</span>
+        </div>
+        <div class="friction-track"
+             role="img"
+             aria-label="Information visibility: low friction">
+          <span class="friction-fill low"
+                style="width:22%"></span>
+        </div>
+      </div>
+
+      <div class="friction-item">
+        <div class="friction-head">
+          <strong>Founder escalation load</strong>
+          <span>High</span>
+        </div>
+        <div class="friction-track"
+             role="img"
+             aria-label="Founder escalation load: high friction">
+          <span class="friction-fill high"
+                style="width:91%"></span>
+        </div>
+      </div>
+
+      <div class="map-legend">
+        <span><i class="high"></i>High friction</span>
+        <span><i class="moderate"></i>Moderate</span>
+        <span><i class="low"></i>Low</span>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: FINDING AND INTERVENTIONS -->
+    <div class="map-panel">
+
+      <h4>What the pattern suggests</h4>
+
+      <div class="finding">
+        <strong>Founder-dependent decisions</strong>
+        <p>
+          Routine customer commitments repeatedly
+          escalate to the founder. Unclear delegation
+          thresholds are one possible cause.
+          Customer risk and capacity constraints
+          are alternative explanations to investigate.
+        </p>
+      </div>
+
+      <h4>Priority interventions</h4>
+
+      <div class="action">
+        <strong>01 / Experiment</strong>
+        <p>
+          Test delegated approval thresholds
+          within defined commercial and delivery limits.
+        </p>
+      </div>
+
+      <div class="action">
+        <strong>02 / Investigate</strong>
+        <p>
+          Trace handoff failures and clarify
+          which function owns each decision.
+        </p>
+      </div>
+
+      <div class="action">
+        <strong>03 / Review</strong>
+        <p>
+          Examine recurring escalations before
+          adding a new management process.
+        </p>
+      </div>
+
+      <p class="measure-title">Measures of success</p>
+
+      <p class="measures">
+        Decision cycle time · Founder escalations ·
+        Exception frequency · Handoff completion
+      </p>
+
+    </div>
+  </div>
+
+  <p class="map-note">
+    Fictional illustration, not a client case or
+    validated assessment. Bar lengths are conceptual
+    severity indicators, not measured scores.
+    Actual findings are evidence-calibrated and
+    document competing explanations, uncertainty,
+    owners, and a 30–90 day intervention path.
+  </p>
+
 </div>
-<p class="sample-foot">Fictional illustration—not a client case or proven finding. An actual Operating Friction Map documents supporting evidence, contradictions, alternatives, ownership, and a 30–90 day path.</p>
-</div>
+
+  
 <p class="section-end-link"><a class="offer-link light" href="operating-friction-diagnostic/">Explore the Operating Friction Diagnostic <span aria-hidden="true">→</span></a></p>
 </div></section>
 <div aria-hidden="true" class="joint up n" style="--a:#123C3F;--b:#fff;--c:#E3A870"></div>
